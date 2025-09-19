@@ -1,0 +1,17 @@
+﻿@model KorteBroek.Models.WeerViewModel
+
+@{
+    ViewData["Title"] = "Weer";
+}
+
+<div class="text-center">
+    <h1>Kan ik een korte broek aan?</h1>
+    <p>Temperatuur: @Model.Temperatuur °C</p>
+    <p>Regenkans: @Model.Regenkans %</p>
+    <h2>@Model.Antwoord</h2>
+
+    @if (!string.IsNullOrEmpty(Model.AfbeeldingUrl))
+    {
+        <img src="@Model.AfbeeldingUrl" alt="Geen korte broek" />
+    }
+</div>
